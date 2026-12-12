@@ -1,7 +1,7 @@
 name: memcached
 description: Memcached on port 11211
 upstream: docker.io/library/memcached
-version: 1.6.45
+version: 1.6.46
 aliases: minor latest
 loader: dynamic
 port: 11211
